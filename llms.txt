@@ -1,0 +1,18 @@
+# KnightAgent
+
+> KnightAgent is a managed AI receptionist and dispatcher for home-service companies, sold by Knight Logics. The public sample desk is a rules engine. It does not quote prices, book outside 8–10, 10–12, and 12–2, or place outbound sales calls.
+
+## Pages
+- [Home](https://knightagent.com/)
+- [pricing](https://knightagent.com/pricing)
+- [contact](https://knightagent.com/contact)
+- [privacy](https://knightagent.com/privacy)
+- [terms](https://knightagent.com/terms)
+- [cookies](https://knightagent.com/cookies)
+- [disclaimer](https://knightagent.com/disclaimer)
+- [Open the sample desk](https://knightagent.com/desk)
+
+## Operator
+
+- Parent: [Knight Logics](https://knightlogics.com)
+- Phone: (813) 773-5553
