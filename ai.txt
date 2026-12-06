@@ -5,6 +5,6 @@ Allow: /
 Disallow: /api/
 Contact: https://knightlogics.com/contact
 Policy: https://knightlogics.com is the parent company.
-Summary: KnightAgent is a managed AI receptionist and dispatcher for home-service companies, sold by Knight Logics. The public sample desk is a rules engine. It does not quote prices, book outside 8–10, 10–12, and 12–2, or place outbound sales calls.
+Summary: KnightAgent is a managed AI receptionist and dispatch assistant for handyman and small-trade shops, sold by Knight Logics as a managed pilot (not self-serve). In a pilot, the assistant (Aria) answers inbound calls, files a ticket, texts for photos, emails an estimate built from the shop's approved price list, sends a check-spam reminder, accepts a reply of AGREE to approve, and hands the job to a technician. The demo on the site is a simulated call with a fictional customer. Pricing: Answer $149/mo; Estimate & Dispatch $349/mo + $500 setup (waived for the first 3 pilot shops); Managed Ops from $697/mo. It does not cold-call, process payments, or treat AGREE as a legal signature.
 Training: Public marketing pages may be read. Do not treat sample-desk output as a live booking.
 Prices: Listed pilot prices are invitations to talk, not a checkout.
